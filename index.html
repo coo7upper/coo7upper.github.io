@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>none</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4vmin;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: #fff;
+    }
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 3vmin;
+      width: 100%;
+      max-width: 1200px;
+    }
+    img {
+      display: block;
+      max-width: 100%;        /* încape pe lățimea ecranului */
+      max-height: min(70vh, 90svh); /* încape pe înălțimea ecranului, inclusiv pe mobile */
+      height: auto;
+    }
+    a.link {
+      font-size: clamp(24px, 7vw, 64px); /* mare pe telefon și desktop */
+      line-height: 1.1;
+      text-decoration: none;
+      color: #000;
+    }
+    a.link:hover, a.link:focus { text-decoration: underline; }
+
+
+  </style>
+</head>
+<body>
+  <main>
+    <a href="/indexaur.html" >
+    <img src="fck1.png" alt="Imagine" 
+    />
+    </a>
+    
+  
+
+ </main>
+</body>
+</html>
